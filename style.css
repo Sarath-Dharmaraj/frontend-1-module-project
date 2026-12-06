@@ -1,0 +1,258 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    padding: 0.8rem;
+    background-color: #1a1c19;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem;
+    color:  #e0d6c2;
+    border: 1px solid #e0d6c2;
+    border-radius: 30px;
+    padding: 0.2rem;
+    margin: 0.5rem 0;
+}
+header h2{
+    width: 30%;
+    padding: 1rem auto;
+    background-color: #343124;
+    text-align: center;
+    border-radius: 25px;
+    padding: 0.7rem 0;
+}
+nav{
+    flex: 1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem;
+}
+.nav-link, .menu-btn{
+    text-decoration: none;
+    color:  #e0d6c2;
+    text-align: center;
+    border: 1px solid #e0d6c2;
+    border-radius: 25px;
+    padding: 1rem 3rem;
+}
+.nav-link:hover, .menu-btn:hover{
+    color:#343124;
+    background-color: #e0d6c2;
+}
+#contact-link{
+    margin-left: auto;
+}
+.menu-btn{
+    display: none;
+    background-color: #1a1c19;
+}
+
+main {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-areas:
+        "card1 card2 card2"
+        "card1 card3 card4";
+    gap: 1rem;
+}
+
+.card-1{
+    grid-area: card1;
+    background-color: #e0d6c2;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 1rem;
+    gap: 1rem;
+    border-radius: 30px;
+
+}
+.card p, .card h2{
+    margin: 0 1.5rem;
+}
+.card .title{
+    border: 1px solid #343124;
+    border-radius: 20px;
+    width: fit-content;
+    padding: 0 0.3rem;
+}
+.img-box{
+    border-radius: 16px;
+    overflow: hidden;
+}
+.card .img-box img {
+  width: 100%;
+  aspect-ratio: 3 / 4;      
+  object-fit: cover;    
+  display: block;
+  transition: transform 0.4s ease;
+}
+.card:hover .img-box img {
+  transform: scale(1.08);
+}
+.card-footer {
+    width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #343124;
+  padding: 1.25rem 0 0.5rem;
+}
+.right-arrow::before{
+    content: '\2192';
+}
+
+.card-2{
+    grid-area: card2;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    background-color: #8f8868;
+    padding: 1rem;
+    border-radius: 30px;
+}
+.card-2-container{
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 1rem;
+}
+.container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    width: 100%;
+}
+.card-2 .img-box{
+    width: 45%;
+    flex-shrink: 0;
+}
+.card-2 .img-box img{
+    aspect-ratio: 16 / 10;
+    object-position: center 25%;
+}
+.card-3{
+    grid-area: card3;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    background-color: #976c54;
+    padding: 1rem;
+    border-radius: 30px;
+}
+.card-3 .img-box {
+  width: 100%;
+  border-radius: 24px;
+  overflow: hidden;
+}
+
+.card-3 .img-box img {
+  width: 100%;
+  aspect-ratio: 16 / 6;       
+  object-fit: cover;          
+  display: block;
+  transition: transform 0.4s ease;
+}
+.card-3 .container{
+    padding: 0 1.5rem;
+}
+.card-3-container{
+    display: flex;
+}
+.circle{
+    width: 2rem;
+    height: 2rem;
+    background-color: #343124;
+    border-radius: 50%;
+}
+.card-3 h1 {
+  position: relative;
+}
+
+.card-3 h1::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 3px;
+  background-color: currentColor;
+  transition: width 0.3s ease-in;
+}
+.card-3:hover h1::after {
+  width: 100%;
+}
+.card-4{
+    grid-area: card4;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 1rem;
+    background-color: #b5a38d;
+    padding: 1rem;
+    border-radius: 30px;
+}
+.card-4 .container{
+    align-items: flex-start;
+}
+.card-4 .img-box{
+    width: 5.5rem;
+    height: 5.5rem;
+    border-radius: 50%;
+    margin-right: 1.5rem;
+}
+.card-4 .img-box img{
+    width: 100%;
+    height: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+}
+.card-4-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 1rem 1.5rem;
+    padding: 0.8rem 0;
+    border-top: 2px solid #1a1c19;
+    border-bottom: 6px double #1a1c19;
+}
+.card-4-container p{
+    margin: 0;
+}
+@media (max-width: 1024px){
+    nav{
+        display: none;
+    }
+    header h2{
+        flex: 1;
+    }
+    .menu-btn{
+        display: block;
+    }
+    .card-2 .container{
+        flex-direction: column;
+    }
+    .card-2 .img-box{
+        width: 100%;
+    }
+    main {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "card1"
+            "card2"
+            "card3"
+            "card4";
+    }
+}
